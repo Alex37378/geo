@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.pink{
+    fill: pink;
+    stroke: #32CD32;
+    stroke-width: 1;
+}
+.red {
+    fill: red;
+    stroke: #32CD32;
+    stroke-width: 1;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+.pinkName {
+    color: rgb(208, 99, 117);
+}
+
+.type{
+    height: 30px;
+}
+
+.sub{
+    height: 30px;
+}
+
+.good{
+    color: #32CD32;
+}
+
+.bad{
+    color: red;
+}
+
+.terrible{
+    color: rgb(158, 3, 3);
+}
+
+.maps{
+
+}
+
+.info{
+
+}
+
+.top-section{
+    display: flex;
+    flex-direction: row;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+}
+
+.layout {
+  display: flex;
+  gap: 2rem;
+  padding: 1rem;
+  align-items: flex-start;
+}
+
+.map {
+  flex: 2;
+  min-width: 0;
+}
+
+.map svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.info {
+  flex: 1;
+  max-width: 300px;
+}
